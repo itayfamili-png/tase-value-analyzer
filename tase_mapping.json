@@ -1,0 +1,281 @@
+[
+  {
+    "security_id": "1081124",
+    "hebrew_name": "אלביט מערכות",
+    "english_name": "Elbit Systems",
+    "tase_ticker": "ESLT.TA",
+    "us_ticker": "ESLT",
+    "sector": "Aerospace & Defense",
+    "index": "ת\"א 35 / ת\"א טכנולוגיה"
+  },
+  {
+    "security_id": "273011",
+    "hebrew_name": "נייס",
+    "english_name": "NICE",
+    "tase_ticker": "NICE.TA",
+    "us_ticker": "NICE",
+    "sector": "Technology / Software",
+    "index": "ת\"א 35 / ת\"א טכנולוגיה"
+  },
+  {
+    "security_id": "1084557",
+    "hebrew_name": "נובה",
+    "english_name": "Nova",
+    "tase_ticker": "NVMI.TA",
+    "us_ticker": "NVMI",
+    "sector": "Technology / Semiconductors",
+    "index": "ת\"א 35 / ת\"א טכנולוגיה"
+  },
+  {
+    "security_id": "1095264",
+    "hebrew_name": "קמטק",
+    "english_name": "Camtek",
+    "tase_ticker": "CAMT.TA",
+    "us_ticker": "CAMT",
+    "sector": "Technology / Semiconductors",
+    "index": "ת\"א 35 / ת\"א טכנולוגיה"
+  },
+  {
+    "security_id": "1082379",
+    "hebrew_name": "טאואר",
+    "english_name": "Tower Semiconductor",
+    "tase_ticker": "TSEM.TA",
+    "us_ticker": "TSEM",
+    "sector": "Technology / Semiconductors",
+    "index": "ת\"א 35 / ת\"א טכנולוגיה"
+  },
+  {
+    "security_id": "281014",
+    "hebrew_name": "איי.סי.אל",
+    "english_name": "ICL Group",
+    "tase_ticker": "ICL.TA",
+    "us_ticker": "ICL",
+    "sector": "Basic Materials / Chemicals",
+    "index": "ת\"א 35 / ת\"א תעשייה"
+  },
+  {
+    "security_id": "629014",
+    "hebrew_name": "טבע",
+    "english_name": "Teva Pharmaceutical",
+    "tase_ticker": "TEVA.TA",
+    "us_ticker": "TEVA",
+    "sector": "Healthcare / Pharmaceuticals",
+    "index": "ת\"א 35"
+  },
+  {
+    "security_id": "1082312",
+    "hebrew_name": "מג'יק",
+    "english_name": "Magic Software",
+    "tase_ticker": "MGIC.TA",
+    "us_ticker": "MGIC",
+    "sector": "Technology / Software",
+    "index": "ת\"א טכנולוגיה"
+  },
+  {
+    "security_id": "1082965",
+    "hebrew_name": "אודיוקודס",
+    "english_name": "AudioCodes",
+    "tase_ticker": "AUDC.TA",
+    "us_ticker": "AUDC",
+    "sector": "Technology / Communications",
+    "index": "ת\"א טכנולוגיה"
+  },
+  {
+    "security_id": "1082510",
+    "hebrew_name": "גילת",
+    "english_name": "Gilat Satellite Networks",
+    "tase_ticker": "GILT.TA",
+    "us_ticker": "GILT",
+    "sector": "Technology / Communications",
+    "index": "ת\"א טכנולוגיה"
+  },
+  {
+    "security_id": "1083799",
+    "hebrew_name": "סאפיינס",
+    "english_name": "Sapiens International",
+    "tase_ticker": "SPNS.TA",
+    "us_ticker": "SPNS",
+    "sector": "Technology / Software",
+    "index": "ת\"א טכנולוגיה"
+  },
+  {
+    "security_id": "1095819",
+    "hebrew_name": "פריון נטוורק",
+    "english_name": "Perion Network",
+    "tase_ticker": "PERI.TA",
+    "us_ticker": "PERI",
+    "sector": "Technology / AdTech",
+    "index": "ת\"א טכנולוגיה"
+  },
+  {
+    "security_id": "256016",
+    "hebrew_name": "פורמולה מערכות",
+    "english_name": "Formula Systems",
+    "tase_ticker": "FORTY.TA",
+    "us_ticker": "FORTY",
+    "sector": "Technology / IT Services",
+    "index": "ת\"א 90 / ת\"א טכנולוגיה"
+  },
+  {
+    "security_id": "720011",
+    "hebrew_name": "אנלייט אנרגיה",
+    "english_name": "Enlight Renewable Energy",
+    "tase_ticker": "ENLT.TA",
+    "us_ticker": "ENLT",
+    "sector": "Utilities / Renewable Energy",
+    "index": "ת\"א 35 / ת\"א קלינטק"
+  },
+  {
+    "security_id": "1134402",
+    "hebrew_name": "אורמת טכנולוגיות",
+    "english_name": "Ormat Technologies",
+    "tase_ticker": "ORA.TA",
+    "us_ticker": "ORA",
+    "sector": "Utilities / Renewable Energy",
+    "index": "ת\"א 35 / ת\"א קלינטק"
+  },
+  {
+    "security_id": "1175116",
+    "hebrew_name": "נאייקס",
+    "english_name": "Nayax",
+    "tase_ticker": "NYAX.TA",
+    "us_ticker": "NYAX",
+    "sector": "Technology / FinTech Hardware",
+    "index": "ת\"א 90 / ת\"א טכנולוגיה"
+  },
+  {
+    "security_id": "426015",
+    "hebrew_name": "חילן",
+    "english_name": "Hilan",
+    "tase_ticker": "HLAN.TA",
+    "us_ticker": null,
+    "sector": "Technology / IT Services",
+    "index": "ת\"א 90 / ת\"א טכנולוגיה"
+  },
+  {
+    "security_id": "445015",
+    "hebrew_name": "מטריקס",
+    "english_name": "Matrix IT",
+    "tase_ticker": "MTRX.TA",
+    "us_ticker": null,
+    "sector": "Technology / IT Services",
+    "index": "ת\"א 90 / ת\"א טכנולוגיה"
+  },
+  {
+    "security_id": "1082361",
+    "hebrew_name": "וואן טכנולוגיות",
+    "english_name": "One Software Technologies",
+    "tase_ticker": "ONE.TA",
+    "us_ticker": null,
+    "sector": "Technology / IT Services",
+    "index": "ת\"א 90 / ת\"א טכנולוגיה"
+  },
+  {
+    "security_id": "156018",
+    "hebrew_name": "מלם תים",
+    "english_name": "Malam Team",
+    "tase_ticker": "MLTM.TA",
+    "us_ticker": null,
+    "sector": "Technology / IT Services",
+    "index": "ת\"א 90 / ת\"א טכנולוגיה"
+  },
+  {
+    "security_id": "1176239",
+    "hebrew_name": "נקסט ויז'ן",
+    "english_name": "Next Vision",
+    "tase_ticker": "NXSN.TA",
+    "us_ticker": null,
+    "sector": "Technology / Defense Optics",
+    "index": "ת\"א 90 / ת\"א טכנולוגיה"
+  },
+  {
+    "security_id": "1091065",
+    "hebrew_name": "מיטרוניקס",
+    "english_name": "Maytronics",
+    "tase_ticker": "MTRN.TA",
+    "us_ticker": null,
+    "sector": "Industrials / Robotics",
+    "index": "ת\"א 90 / ת\"א תעשייה"
+  },
+  {
+    "security_id": "601013",
+    "hebrew_name": "מנועי בית שמש",
+    "english_name": "Bet Shemesh Engines",
+    "tase_ticker": "BSEN.TA",
+    "us_ticker": null,
+    "sector": "Industrials / Aerospace",
+    "index": "ת\"א 90 / ת\"א תעשייה"
+  },
+  {
+    "security_id": "328013",
+    "hebrew_name": "פריורטק",
+    "english_name": "Priortech",
+    "tase_ticker": "PRTC.TA",
+    "us_ticker": null,
+    "sector": "Technology / Semiconductors",
+    "index": "ת\"א 90 / ת\"א טכנולוגיה"
+  },
+  {
+    "security_id": "739037",
+    "hebrew_name": "אלקטרה",
+    "english_name": "Electra",
+    "tase_ticker": "ELTR.TA",
+    "us_ticker": null,
+    "sector": "Industrials / Engineering",
+    "index": "ת\"א 35 / ת\"א תעשייה"
+  },
+  {
+    "security_id": "746016",
+    "hebrew_name": "שטראוס",
+    "english_name": "Strauss Group",
+    "tase_ticker": "STRS.TA",
+    "us_ticker": null,
+    "sector": "Consumer Defensive / Food",
+    "index": "ת\"א 35"
+  },
+  {
+    "security_id": "374017",
+    "hebrew_name": "תדיראן גרופ",
+    "english_name": "Tadiran Group",
+    "tase_ticker": "TDRN.TA",
+    "us_ticker": null,
+    "sector": "Industrials / Climate & Energy",
+    "index": "ת\"א 90 / ת\"א תעשייה"
+  },
+  {
+    "security_id": "587014",
+    "hebrew_name": "ארית תעשיות",
+    "english_name": "Aryt Industries",
+    "tase_ticker": "ARYT.TA",
+    "us_ticker": null,
+    "sector": "Industrials / Defense",
+    "index": "ת\"א תעשייה"
+  },
+  {
+    "security_id": "1123355",
+    "hebrew_name": "אנרג'יקס",
+    "english_name": "Energix Renewable Energies",
+    "tase_ticker": "ENRG.TA",
+    "us_ticker": null,
+    "sector": "Utilities / Renewable Energy",
+    "index": "ת\"א 35"
+  },
+  {
+    "security_id": "604611",
+    "hebrew_name": "בנק לאומי",
+    "english_name": "Bank Leumi",
+    "tase_ticker": "LUMI.TA",
+    "us_ticker": null,
+    "sector": "Financial Services / Banks",
+    "index": "ת\"א 35 / ת\"א בנקים"
+  },
+  {
+    "security_id": "1119478",
+    "hebrew_name": "קבוצת עזריאלי",
+    "english_name": "Azrieli Group",
+    "tase_ticker": "AZRG.TA",
+    "us_ticker": null,
+    "sector": "Real Estate / REIT",
+    "index": "ת\"א 35 / ת\"א נדל\"ן"
+  }
+]
